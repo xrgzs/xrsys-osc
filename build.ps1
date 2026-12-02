@@ -102,8 +102,7 @@ if (Test-Path 'osc\xrsoft.exe') {
     # 下载所需文件
     # Get-LanzouFile -Uri "https://xrgzs.lanzoum.com/iy02F3ppu8mj" -OutFile "osc\xrkms\KMS_VL_ALL_AIO.cmd"
     Invoke-RobustRequest -Uri "https://file.icve.com.cn/file_doc/508/225/7F1385E8B6354AD5EFDF855D2215C8B7.cmd" -OutFile "osc\xrkms\KMS_VL_ALL_AIO.cmd"
-    # Get-LanzouFile -Uri "https://xrgzs.lanzoum.com/iHBP43urw1ed" -OutFile "osc\xrkms\HEU.exe"
-    Invoke-RobustRequest -Uri "https://file.icve.com.cn/file_doc/832/132/D02212C7FB76461347686D99CFBD25C6.exe" -OutFile "osc\xrkms\HEU.exe"
+    Get-LanzouFile -Uri "https://xrgzs.lanzouc.com/iy36K4i4zryd" -OutFile "osc\xrkms\HEU.exe"
     # Get-LanzouFile -Uri "https://xrgzs.lanzoum.com/ioetN3tdzwzi" -OutFile "osc\xrsoft.exe"
     Invoke-RobustRequest -Uri "https://file.icve.com.cn/file_doc/574/665/8FBA67441509BFD9618F74A1283E1449.exe" -OutFile "osc\xrsoft.exe"
     Invoke-RobustRequest -Uri "https://raw.githubusercontent.com/massgravel/Microsoft-Activation-Scripts/refs/heads/master/MAS/Separate-Files-Version/Activators/TSforge_Activation.cmd" -OutFile "osc\xrkms\TSforge_Activation.cmd"
@@ -121,7 +120,7 @@ if (Test-Path 'osc\xrsoft.exe') {
 # 验证文件
 Test-SHA256 -Hashes @{
     "osc\xrkms\KMS_VL_ALL_AIO.cmd"       = "CEE80B2DE0CA33BE709C33E6725E81D28FC366565211B4E1D996951512AA0049"
-    "osc\xrkms\HEU.exe"                  = "6AD72AF453A9C4DB99A30317E97689E893A110681E84655392865C8A813E8A5C"
+    "osc\xrkms\HEU.exe"                  = "B5888345E288C6B592DA0DE6940E7ACC74BF86E977DA62831EB0EC2DA00F1ECF"
     "osc\xrsoft.exe"                     = "A96DAB666AD7C9606D478F0A06539D25AF1DA4084BA0A87586541601434988CB"
     "osc\apifiles\vivetool\ViVeTool.exe" = "D3B69C982622A26AD0B37C65B8F006B5139E50AEB45FDA68734A33CA28706DEA"
     "osc\apifiles\RunWanDrv.exe"         = "29A77FD56397239552EA7B8636D2F8954BD37EB40286C2692A92ECD17DEE434C"
