@@ -14,7 +14,9 @@
 Win7兼容性模块.exe|https://url.xrgzs.top/VxKex| |VxKex|win7|AMD64
 
 ; --- 压缩工具 ---
-Bandizip.exe|https://url.xrgzs.top/bandizip| |bandizip|not-xp|
+Bandizip.exe|https://url.xrgzs.top/bandizip| |bandizip|win10+|AMD64
+Bandizip7.exe|https://url.xrgzs.top/bandizip7| |bandizip|not-win10|AMD64
+Bandizip7.exe|https://url.xrgzs.top/bandizip7| |bandizip|not-xp|x86
 360压缩.exe|https://url.xrgzs.top/360yasuo| |bandizip 360压缩 好压|xp|
 
 ; --- 输入法 ---
