@@ -57,6 +57,8 @@ if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% GEQ 2 (
     reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" /v "EnableLUA" /t REG_DWORD /d 0 /f
     reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" /v "PromptOnSecureDesktop" /t REG_DWORD /d 0 /f
     reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" /v "ConsentPromptBehaviorAdmin" /t REG_DWORD /d 0 /f
+    echo 优化完成前断网
+    call "%~dp0apifiles\deployment-firewall.bat" block
 )
 if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% GEQ 3 (
     echo 关闭保留储存

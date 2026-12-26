@@ -338,4 +338,5 @@ if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% GEQ 4 (
 )
 
 
+call "%~dp0..\apifiles\deployment-firewall.bat" unblock
 exit
