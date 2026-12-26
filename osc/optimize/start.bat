@@ -250,6 +250,7 @@ if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% GEQ 4 (
     echo ½ûÓÃSmart App Control£¬ÐÞ¸´Windows Installer°²×°»ºÂý
     if exist "%systemdrive%\Windows\System32\CiTool.exe" (
         reg add "HKLM\SYSTEM\CurrentControlSet\Control\CI\Policy" /f /v "VerifiedAndReputablePolicyState" /t REG_DWORD /d 0
+        reg add "HKLM\SYSTEM\CurrentControlSet\Control\CI\Protected" /f /v "VerifiedAndReputablePolicyStateMinValueSeen" /t REG_DWORD /d 0
         echo | CiTool.exe -r
     )
 
