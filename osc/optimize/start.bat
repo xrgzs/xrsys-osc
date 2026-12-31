@@ -333,6 +333,30 @@ if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% GEQ 4 (
     powershell -NoLogo -NoProfile -ExecutionPolicy bypass -File "LockScreenStatus.ps1" >>"%systemdrive%\Windows\Setup\xrosc-lss.log" 2>&1
 )
 
+if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% EQU 2 (
+    echo win7系统WU服务处理
+    echo yes>"%systemdrive%\Windows\Setup\xrsysnowu.txt"
+)
+if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% EQU 3 (
+    echo Win8启用UAC
+    echo yes>"%systemdrive%\Windows\Setup\xrsysuac.txt"
+    echo win8系统WU服务处理
+    echo yes>"%systemdrive%\Windows\Setup\xrsysnowu.txt"
+)
+
+@REM 不处理WU服务
+@REM if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% EQU 4 (
+@REM     echo win10+系统WU服务处理
+@REM     echo yes>"%systemdrive%\Windows\Setup\xrsyswu.txt"
+@REM )
+
+if exist "%systemdrive%\Windows\Setup\xrsyswu.txt" (
+    start "" /wait /min "%~dp0..\apifiles\Wub.exe" /E
+) else if exist "%systemdrive%\Windows\Setup\xrsysfkwu.txt" (
+    start "" /wait /min "%~dp0..\apifiles\Wub.exe" /D /P
+) else if exist "%systemdrive%\Windows\Setup\xrsysnowu.txt" (
+    start "" /wait /min "%~dp0..\apifiles\Wub.exe" /D
+)
 
 call "%~dp0..\apifiles\deployment-firewall.bat" unblock
 exit

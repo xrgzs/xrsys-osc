@@ -326,7 +326,6 @@ if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% GEQ 3 (
     regedit /s "%~dp0apifiles\WDDisable.reg"
     "%XRSYS_OSC_NSUDO_EXE%" -U:T -P:E -wait regedit /s "%~dp0apifiles\WDDisable.reg"
     "%XRSYS_OSC_NSUDO_EXE%" -U:T -P:E -wait regedit /s "%~dp0apifiles\WUdrivers-disable.reg"
-    start "" /wait /min "%~dp0apifiles\Wub.exe" /D /P
     echo 关闭VBS基于虚拟化的安全性
     bcdedit /set hypervisorlaunchtype off
     echo 关闭显示首次登录动画
@@ -377,7 +376,6 @@ if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% GEQ 3 (
     rem 关闭保留储存
     reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\ReserveManager" /v ShippedWithReserves /t REG_DWORD /d 0 /f
     "%XRSYS_OSC_NSUDO_EXE%" -U:T -P:E -wait regedit /s "%~dp0apifiles\WUdrivers-disable.reg"
-    start "" /wait "%~dp0apifiles\Wub.exe" /D /P
     echo 关闭显示你的数据将在你所在的国家或地区之外进行处理
     taskkill /f /im WWAHost.exe
     reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\CloudExperienceHost\Intent\PersonalDataExport" /f /v "PDEShown" /t REG_DWORD /d 2

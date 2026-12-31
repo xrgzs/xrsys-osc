@@ -370,32 +370,6 @@ if exist "software.bat" echo y | start "" /wait /min "software.bat"
 
 :afterlife
 echo [OSC]正在处理后续事项...>"%systemdrive%\Windows\Setup\wallname.txt"
-if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% EQU 2 (
-    echo win7系统WU服务处理
-    echo yes>"%systemdrive%\Windows\Setup\xrsysnowu.txt"
-)
-if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% EQU 3 (
-    echo Win8启用UAC
-    echo yes>"%systemdrive%\Windows\Setup\xrsysuac.txt"
-    echo win8系统WU服务处理
-    echo yes>"%systemdrive%\Windows\Setup\xrsysnowu.txt"
-)
-
-if %XRSYS_OSC_WINDOWS_VERSION_LEVEL% EQU 4 (
-    echo win10+系统WU服务处理
-    echo yes>"%systemdrive%\Windows\Setup\xrsyswu.txt"
-)
-
-:disablewu
-echo 按需关闭WU
-if exist "%systemdrive%\Windows\Setup\xrsyswu.txt" (
-    start "" /wait /min "%~dp0apifiles\Wub.exe" /E
-) else if exist "%systemdrive%\Windows\Setup\xrsysfkwu.txt" (
-    start "" /wait /min "%~dp0apifiles\Wub.exe" /D /P
-) else if exist "%systemdrive%\Windows\Setup\xrsysnowu.txt" (
-    start "" /wait /min "%~dp0apifiles\Wub.exe" /D
-)
-
 
 :finalpower
 echo 应用最终电源偏好
