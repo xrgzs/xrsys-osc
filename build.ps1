@@ -103,8 +103,7 @@ if (Test-Path 'osc\xrsoft.exe') {
     # Get-LanzouFile -Uri "https://xrgzs.lanzoum.com/iy02F3ppu8mj" -OutFile "osc\xrkms\KMS_VL_ALL_AIO.cmd"
     Invoke-RobustRequest -Uri "https://file.icve.com.cn/file_doc/508/225/7F1385E8B6354AD5EFDF855D2215C8B7.cmd" -OutFile "osc\xrkms\KMS_VL_ALL_AIO.cmd"
     Get-LanzouFile -Uri "https://xrgzs.lanzouc.com/ilbwk4kvav8f" -OutFile "osc\xrkms\HEU.exe"
-    # Get-LanzouFile -Uri "https://xrgzs.lanzoum.com/ioetN3tdzwzi" -OutFile "osc\xrsoft.exe"
-    Invoke-RobustRequest -Uri "https://file.icve.com.cn/file_doc/574/665/8FBA67441509BFD9618F74A1283E1449.exe" -OutFile "osc\xrsoft.exe"
+    Get-LanzouFile -Uri "https://xrgzs.lanzouc.com/iQxTa4lbpyta" -OutFile "osc\xrsoft.exe"
     Invoke-RobustRequest -Uri "https://raw.githubusercontent.com/massgravel/Microsoft-Activation-Scripts/refs/heads/master/MAS/Separate-Files-Version/Activators/TSforge_Activation.cmd" -OutFile "osc\xrkms\TSforge_Activation.cmd"
     # Get-LanzouFile -Uri "https://xrgzs.lanzouc.com/iERC34am0o9a" -OutFile "osc\apifiles\RunWanDrv.exe"
     Invoke-RobustRequest -Uri "https://file.icve.com.cn/file_doc/198/675/318A8DB1A66308D852185F39775C86DC.exe" -OutFile "osc\apifiles\RunWanDrv.exe"
@@ -121,7 +120,7 @@ if (Test-Path 'osc\xrsoft.exe') {
 Test-SHA256 -Hashes @{
     "osc\xrkms\KMS_VL_ALL_AIO.cmd"       = "CEE80B2DE0CA33BE709C33E6725E81D28FC366565211B4E1D996951512AA0049"
     "osc\xrkms\HEU.exe"                  = "7D6C41A9FC6BEC0D78E9DE08ADAAC7A9246AAEE774D21B512492E015946AA299"
-    "osc\xrsoft.exe"                     = "A96DAB666AD7C9606D478F0A06539D25AF1DA4084BA0A87586541601434988CB"
+    "osc\xrsoft.exe"                     = "63119F28D6295E740FCD212A434723A8FE79E53024E93E0C3FBCBDE09F63AFC7"
     "osc\apifiles\vivetool\ViVeTool.exe" = "D3B69C982622A26AD0B37C65B8F006B5139E50AEB45FDA68734A33CA28706DEA"
     "osc\apifiles\RunWanDrv.exe"         = "29A77FD56397239552EA7B8636D2F8954BD37EB40286C2692A92ECD17DEE434C"
 }
